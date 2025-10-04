@@ -1,0 +1,25 @@
+GET http://localhost:5000/books
+Authorization: Beaer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImhvbGV0ZXgiLCJpYXQiOjE3NTk1Njg5NDIsImV4cCI6MTc1OTU2ODk3Mn0.HB8ErJxxBCQCZZzbxIZquRihlB8gb6j_tUkm6i-Qqfs
+###
+POST http://localhost:5500/login
+Content-Type: application/json
+
+{
+  "username": "holetex"
+}
+
+###
+POST http://localhost:5500/refreshToken
+Content-Type: application/json
+
+{
+    "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImhvbGV0ZXgiLCJpYXQiOjE3NTk1Njg4NDgsImV4cCI6MTc1OTU2ODg3OH0.yqKPab5HOqV0wWIuQ48zfNLOQK5HE4m92L09MjVOLAs"
+}
+
+###
+POST http://localhost:5500/logout
+Content-Type: application/json
+
+{
+    "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImhvbGV0ZXgiLCJpYXQiOjE3NTk1Njg4NDgsImV4cCI6MTc1OTU2ODg3OH0.yqKPab5HOqV0wWIuQ48zfNLOQK5HE4m92L09MjVOLAs"
+}
